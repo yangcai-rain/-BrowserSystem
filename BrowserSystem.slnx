@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="BrowserSystem.vcxproj" Id="099ab5cf-0653-46a6-afa8-d91550412164" />
+</Solution>
